@@ -22,7 +22,7 @@ JoyPass chỉ là một tệp `.exe`, viết bằng Rust. Không cần cài đ�
 
 Tất cả các máy phải ở trong cùng một mạng nội bộ.
 
-1. [Biên dịch](#biên-dịch) `joypass.exe` rồi chép vào từng máy.
+1. Tải `joypass.exe` từ [Releases](https://github.com/camvinh/JoyPass/releases/latest) rồi chép vào từng máy. Bạn cũng có thể [tự biên dịch](#biên-dịch).
 2. Mở JoyPass trên máy cắm bàn phím và chuột. Chọn **Có, điều khiển từ máy này**. Đây là máy chính.
 3. Nếu Tường lửa Windows hỏi, hãy bấm **Cho phép**. Nếu không, các máy khác không kết nối được.
 4. Mở JoyPass trên các máy còn lại. Chọn **Không, để máy khác điều khiển**, rồi nhập mã ghép nối hiển thị trên máy chính.

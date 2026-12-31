@@ -13,7 +13,7 @@
 
 所有电脑必须在同一局域网。
 
-1. 把 `joypass.exe` 复制到每台电脑。它是单个文件，不用安装。
+1. 从 [Releases](https://github.com/camvinh/JoyPass/releases/latest) 下载 `joypass.exe`，复制到每台电脑。它是单个文件，不用安装。
 2. 在插着键鼠的电脑上打开它，选“是”。
 3. 若 Windows 防火墙询问，点“允许”。若没有允许，其他电脑就连不上。
 4. 在其他电脑上打开它，选“否”，输入第一台电脑上显示的配对码。

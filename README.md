@@ -26,7 +26,7 @@ It is a single `.exe` written in Rust. There is nothing to install, no account a
 
 All PCs must be on the same local network.
 
-1. [Build](#build) `joypass.exe` and copy it to each PC.
+1. Download `joypass.exe` from [Releases](https://github.com/camvinh/JoyPass/releases/latest) and copy it to each PC. You can also [build it yourself](#build).
 2. Open it on the PC that has the keyboard and mouse. Choose **Yes, control others from here**. This is the main PC.
 3. If Windows Firewall asks, click **Allow**. Other PCs cannot connect without this.
 4. Open it on each other PC. Choose **No, let it be controlled**, then enter the pairing code shown on the main PC.

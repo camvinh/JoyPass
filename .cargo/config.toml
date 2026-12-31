@@ -1,0 +1,5 @@
+# 本项目用 Rust GNU 工具链编译，不需要安装 Visual Studio。
+# llvm-dlltool.exe 由 llvm-tools 组件的 llvm-ar.exe 改名而来，见 README。
+[target.x86_64-pc-windows-gnu]
+linker = "rust-lld"
+rustflags = ["-Clinker-flavor=ld.lld", "-Cdlltool=llvm-dlltool.exe"]

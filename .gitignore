@@ -1,0 +1,9 @@
+/target
+/dist
+/.magpie-sdd
+/spikes/**/target
+/spikes/gaze/.venv
+# 里面有用户面部的特征数字，不能进仓库
+/spikes/**/data
+__pycache__
+*.log

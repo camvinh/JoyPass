@@ -1,0 +1,237 @@
+# 界面文字。每行六栏，用 | 隔开：简体中文 | 繁體中文 | English | 日本語 | 한국어 | Tiếng Việt
+# 第一栏是程序里用的原文，不能只改这里。{花括号} 里的名字会换成实际内容，各栏都要保留。
+欣越 JoyPass | 欣越 JoyPass | JoyPass | JoyPass | JoyPass | JoyPass
+欣荣创 出品 | 欣榮創 出品 | by 欣荣创 | by 欣荣创 | by 欣荣创 | bởi 欣荣创
+键鼠共享 | 鍵鼠共用 | Shared keyboard and mouse | キーボードとマウスの共有 | 키보드·마우스 공유 | Dùng chung bàn phím và chuột
+欣越已在运行。请点击任务栏右下角的托盘图标打开它。如果 Windows 正在询问是否允许，请先回答。 | 欣越已在執行。請點選工作列右下角的系統匣圖示開啟它。如果 Windows 正在詢問是否允許，請先回答。 | JoyPass is already running. Click its icon in the notification area to open it. If Windows is asking for permission, answer it first. | JoyPass はすでに起動しています。タスクバー右下の通知領域のアイコンをクリックして開いてください。Windows が許可を求めている場合は、先に答えてください。 | JoyPass가 이미 실행 중입니다. 작업 표시줄 오른쪽 아래의 알림 영역 아이콘을 클릭해 여세요. Windows에서 허용 여부를 묻고 있다면 먼저 답하세요. | JoyPass đang chạy. Hãy bấm biểu tượng của nó ở khu vực thông báo để mở. Nếu Windows đang hỏi quyền, hãy trả lời trước.
+窗口启动失败：{e} | 視窗啟動失敗：{e} | The window could not be opened: {e} | ウィンドウを開けませんでした：{e} | 창을 열 수 없습니다: {e} | Không mở được cửa sổ: {e}
+打不开记事本：{e}。请自己打开这个文件：{file} | 無法開啟記事本：{e}。請自行開啟這個檔案：{file} | Notepad could not be opened: {e}. Open this file yourself: {file} | メモ帳を開けませんでした：{e}。このファイルを直接開いてください：{file} | 메모장을 열 수 없습니다: {e}. 이 파일을 직접 여세요: {file} | Không mở được Notepad: {e}. Hãy tự mở tệp này: {file}
+打开设置 | 開啟設定 | Open settings | 設定を開く | 설정 열기 | Mở cài đặt
+查看日志 | 檢視記錄 | View log | ログを表示 | 로그 보기 | Xem nhật ký
+退出 | 結束 | Exit | 終了 | 종료 | Thoát
+未命名电脑 | 未命名電腦 | Unnamed PC | 名前のない PC | 이름 없는 PC | Máy chưa đặt tên
+
+# 顶栏和设置菜单
+重试 | 重試 | Retry | 再試行 | 다시 시도 | Thử lại
+更改角色 | 變更角色 | Change role | 役割を変更 | 역할 변경 | Đổi vai trò
+主控 · 键鼠插在这台电脑上 | 主控 · 鍵鼠接在這台電腦上 | Main · Keyboard and mouse are here | メイン · キーボードとマウスを接続 | 메인 · 키보드와 마우스가 연결된 PC | Máy chính · Bàn phím và chuột cắm ở đây
+被控 · 由其他电脑控制 | 被控 · 由其他電腦控制 | Linked · Controlled by another PC | サブ · 他の PC から操作 | 보조 · 다른 PC에서 제어 | Máy phụ · Do máy khác điều khiển
+设置 | 設定 | Settings | 設定 | 설정 | Cài đặt
+外观 | 外觀 | Appearance | 外観 | 모양 | Giao diện
+跟随系统 | 跟隨系統 | Same as Windows | システムに合わせる | 시스템 설정 | Theo Windows
+浅色 | 淺色 | Light | ライト | 라이트 | Sáng
+深色 | 深色 | Dark | ダーク | 다크 | Tối
+语言 | 語言 | Language | 言語 | 언어 | Ngôn ngữ
+开机自动启动 | 開機自動啟動 | Start with Windows | Windows と同時に起動 | Windows 시작 시 실행 | Khởi động cùng Windows
+启动后只留在托盘 | 啟動後只留在系統匣 | Starts in the notification area | 通知領域で起動します | 알림 영역에서 시작됩니다 | Chạy ẩn ở khu vực thông báo
+切换已暂停 | 切換已暫停 | Switching paused | 切り替え停止中 | 전환 일시 중지됨 | Đã tạm dừng chuyển
+正在控制 {name} | 正在控制 {name} | Controlling {name} | {name} を操作中 | {name} 제어 중 | Đang điều khiển {name}
+已连接 | 已連線 | Connected | 接続済み | 연결됨 | Đã kết nối
+正在查找 | 正在尋找 | Searching | 検索中 | 찾는 중 | Đang tìm
+没有连上 | 沒有連上 | Not connected | 接続できません | 연결 안 됨 | Không kết nối được
+未连接 | 未連線 | Not connected | 未接続 | 연결 안 됨 | Chưa kết nối
+任务管理器等管理员窗口在前台时，键鼠共享会失效。 | 工作管理員等系統管理員視窗在前景時，鍵鼠共用會失效。 | Sharing stops while an administrator window, such as Task Manager, is in front. | タスク マネージャーなど管理者権限のウィンドウが前面にある間は、共有できません。 | 작업 관리자 같은 관리자 권한 창이 앞에 있으면 공유되지 않습니다. | Việc dùng chung sẽ ngừng khi có cửa sổ quản trị viên, như Task Manager, ở phía trước.
+以管理员身份运行 | 以系統管理員身分執行 | Run as administrator | 管理者として実行 | 관리자 권한으로 실행 | Chạy với quyền quản trị
+下次启动生效。打开后能在管理员窗口上使用 | 下次啟動生效。開啟後能在系統管理員視窗上使用 | Takes effect at the next start. Lets sharing work in administrator windows | 次回の起動から有効です。オンにすると管理者ウィンドウでも使えます | 다음 시작부터 적용됩니다. 켜면 관리자 창에서도 쓸 수 있습니다 | Có hiệu lực từ lần khởi động sau. Khi bật, dùng được trên cửa sổ quản trị
+锁屏和 UAC 弹窗时也能被控制 | 鎖定畫面和 UAC 視窗時也能被控制 | Allow control on the lock screen and UAC prompts | ロック画面と UAC 画面でも操作を許可 | 잠금 화면과 UAC 창에서도 제어 허용 | Cho phép điều khiển ở màn hình khóa và hộp thoại UAC
+只用于被控电脑，会安装一个系统服务。要以管理员身份运行 | 只用於被控電腦，會安裝一個系統服務。需以系統管理員身分執行 | For the controlled PC only. Installs a system service. JoyPass must run as administrator | 操作される側の PC 専用です。システムサービスをインストールします。管理者としての実行が必要です | 제어받는 PC에서만 쓰입니다. 시스템 서비스를 설치하며, 관리자 권한으로 실행해야 합니다 | Chỉ dùng cho máy bị điều khiển. Sẽ cài một dịch vụ hệ thống. Cần chạy với quyền quản trị
+请先点“以管理员身份重启”，再改这个开关 | 請先點「以系統管理員身分重新啟動」，再改這個開關 | Click “Restart as administrator” first, then change this option | 先に「管理者として再起動」をクリックしてから、この設定を変更してください | 먼저 “관리자 권한으로 다시 시작”을 클릭한 다음 이 설정을 바꾸세요 | Hãy bấm “Mở lại với quyền quản trị” trước, rồi đổi tùy chọn này
+锁屏输入设置失败：{e} | 鎖定畫面輸入設定失敗：{e} | The lock screen option could not be changed: {e} | ロック画面の設定を変更できませんでした：{e} | 잠금 화면 설정을 바꾸지 못했습니다: {e} | Không đổi được tùy chọn màn hình khóa: {e}
+系统服务没有停下，请稍后再试 | 系統服務沒有停下，請稍後再試 | The system service did not stop. Try again later | システムサービスが停止しませんでした。しばらくしてからもう一度お試しください | 시스템 서비스가 중지되지 않았습니다. 잠시 후 다시 시도하세요 | Dịch vụ hệ thống chưa dừng. Hãy thử lại sau
+试用版不能改这个开关 | 試用版不能改這個開關 | This option is not available in the trial setup | 試用版ではこの設定を変更できません | 시험용에서는 이 설정을 바꿀 수 없습니다 | Bản dùng thử không đổi được tùy chọn này
+请先点“以管理员身份重启”，再关掉它 | 請先按「以系統管理員身分重新啟動」，再關掉它 | Use “Restart as administrator” first, then turn it off | 先に「管理者として再起動」を押してから、オフにしてください | 먼저 ‘관리자 권한으로 다시 시작’을 누른 다음 끄세요 | Hãy mở lại với quyền quản trị trước rồi tắt
+程序文件可能被换过，请重新启动 JoyPass | 程式檔案可能被換過，請重新啟動 JoyPass | The program file may have been replaced. Restart JoyPass | プログラム ファイルが置き換えられた可能性があります。JoyPass を再起動してください | 프로그램 파일이 바뀌었을 수 있습니다. JoyPass를 다시 시작하세요 | Tệp chương trình có thể đã bị thay. Hãy khởi động lại JoyPass
+以管理员身份重启 | 以系統管理員身分重新啟動 | Restart as administrator | 管理者として再起動 | 관리자 권한으로 다시 시작 | Mở lại với quyền quản trị
+自动查找不可用，端口被其他程序占用。请在其他电脑上手动填写本机地址。 | 自動尋找無法使用，連接埠被其他程式佔用。請在其他電腦上手動填寫本機位址。 | Automatic search is unavailable because another program is using the port. Enter this PC's address on your other PCs. | ポートが他のプログラムに使われているため、自動検索を利用できません。他の PC でこの PC のアドレスを入力してください。 | 다른 프로그램이 포트를 사용 중이어서 자동 찾기를 쓸 수 없습니다. 다른 PC에서 이 PC의 주소를 직접 입력하세요. | Không thể tự động tìm vì cổng đang bị chương trình khác dùng. Hãy nhập địa chỉ của máy này trên các máy khác.
+
+# 首次启动
+键盘和鼠标插在这台电脑上吗？ | 鍵盤和滑鼠接在這台電腦上嗎？ | Are the keyboard and mouse plugged into this PC? | キーボードとマウスはこの PC に接続されていますか？ | 키보드와 마우스가 이 PC에 연결되어 있나요? | Bàn phím và chuột có cắm vào máy này không?
+只有一台电脑选“是”，其余电脑都选“否”。以后可以更改。 | 只有一台電腦選「是」，其餘電腦都選「否」。以後可以變更。 | Choose Yes on one PC only, and No on all the others. You can change this later. | 「はい」を選ぶのは 1 台だけです。他の PC では「いいえ」を選びます。後で変更できます。 | 한 대만 ‘예’, 나머지는 ‘아니요’를 선택하세요. 나중에 바꿀 수 있습니다. | Chỉ chọn Có trên một máy, các máy còn lại chọn Không. Bạn có thể đổi sau.
+主控 | 主控 | Main | メイン | 메인 | Máy chính
+被控 | 被控 | Linked | サブ | 보조 | Máy phụ
+键鼠插在这里，由它控制其他电脑。 | 鍵鼠接在這裡，由它控制其他電腦。 | Controls the other PCs. | キーボードとマウスをつなぎ、他の PC を操作します。 | 다른 PC를 제어합니다. | Điều khiển các máy khác.
+没有键鼠，或者想让别的电脑控制它。 | 沒有鍵鼠，或想讓別的電腦控制它。 | Is controlled from the main PC. | メイン PC から操作されます。 | 메인 PC에서 제어합니다. | Được điều khiển từ máy chính.
+是，用它控制其他电脑 | 是，用它控制其他電腦 | Yes, control others from here | はい、ここから操作する | 예, 여기서 제어합니다 | Có, điều khiển từ máy này
+否，让它被控制 | 否，讓它被控制 | No, let it be controlled | いいえ、操作される側にする | 아니요, 제어를 받습니다 | Không, để máy khác điều khiển
+
+# 主控
+屏幕布局 | 螢幕配置 | Screen layout | 画面の配置 | 화면 배치 | Bố trí màn hình
+拖动其他电脑，摆成实际的位置 | 拖曳其他電腦，擺成實際的位置 | Drag the other PCs to match your desk | 他の PC を実際の位置にドラッグ | 다른 PC를 실제 위치로 끌어 놓으세요 | Kéo các máy khác về đúng vị trí thật
+鼠标可以从这条边过去 | 滑鼠可以從這條邊過去 | Mouse can cross here | ここを通って移動 | 마우스가 지나는 경계 | Chuột đi qua được cạnh này
+正在控制的电脑 | 正在控制的電腦 | PC in control | 操作中の PC | 제어 중인 PC | Máy đang điều khiển
+拉回本机 | 拉回本機 | Back to main | メインに戻す | 메인으로 복귀 | Về máy chính
+松手放在这里 | 放開後放在這裡 | Drop here | ここに配置 | 여기에 놓기 | Thả vào đây
+其他电脑连上后会出现在这里 | 其他電腦連上後會出現在這裡 | Other PCs appear here once connected | 接続した PC がここに表示されます | 연결된 PC가 여기에 표시됩니다 | Các máy khác sẽ hiện ở đây khi đã kết nối
+屏 {n} | 螢幕 {n} | Screen {n} | 画面 {n} | 화면 {n} | Màn {n}
+离线 | 離線 | Offline | オフライン | 오프라인 | Ngoại tuyến
+在线 | 線上 | Online | オンライン | 온라인 | Trực tuyến
+本机 | 本機 | This PC | この PC | 이 PC | Máy này
+正在控制 | 正在控制 | In control | 操作中 | 제어 중 | Đang dùng
+配对码 | 配對碼 | Pairing code | ペアリングコード | 페어링 코드 | Mã ghép nối
+更换后，所有电脑都要重新输入。 | 更換後，所有電腦都要重新輸入。 | All PCs must enter the new code. | 全 PC で再入力が必要です。 | 모든 PC에서 다시 입력해야 합니다. | Mọi máy đều phải nhập lại mã.
+确定更换 | 確定更換 | Replace | 変更する | 변경 | Đổi mã
+取消 | 取消 | Cancel | キャンセル | 취소 | Hủy
+复制 | 複製 | Copy | コピー | 복사 | Sao chép
+已复制 | 已複製 | Copied | コピー済み | 복사됨 | Đã chép
+更换 | 更換 | New code | 変更 | 새 코드 | Mã mới
+在其他电脑上选“否”，再输入这个配对码。 | 在其他電腦上選「否」，再輸入這個配對碼。 | On other PCs, choose No and enter it. | 他の PC で「いいえ」を選んで入力 | 다른 PC에서 ‘아니요’ 선택 후 입력 | Trên máy khác, chọn Không rồi nhập mã.
+本机地址 | 本機位址 | This PC's address | この PC のアドレス | 이 PC의 주소 | Địa chỉ máy này
+没有连接网络 | 沒有連上網路 | No network | ネットワーク未接続 | 네트워크 없음 | Không có mạng
+移除 | 移除 | Remove | 削除 | 제거 | Xóa
+鼠标到不了，请贴着在线的屏 | 滑鼠到不了，請貼著線上的螢幕 | Out of reach. Move it next to a screen. | 届きません。画面の隣に置いてください | 닿지 않습니다. 화면 옆에 붙이세요 | Chuột không tới được. Hãy đặt sát màn khác
+还没有其他电脑连上 | 還沒有其他電腦連上 | No other PCs connected yet | 接続中の PC はありません | 아직 연결된 PC가 없습니다 | Chưa có máy nào khác kết nối
+暂停切换 | 暫停切換 | Pause switching | 切り替えを停止 | 전환 일시 중지 | Tạm dừng chuyển
+鼠标只留在本机 | 滑鼠只留在本機 | Keep the mouse on this PC | マウスをこの PC に留める | 마우스를 이 PC에만 둡니다 | Giữ chuột ở máy này
+已暂停，鼠标只留在本机 | 已暫停，滑鼠只留在本機 | Paused. Mouse stays on this PC | 停止中。この PC から出ません | 중지됨. 이 PC에만 머뭅니다 | Đã dừng. Chuột ở lại máy này
+共用剪贴板和拖动 | 共用剪貼簿和拖曳 | Share clipboard and drags | コピーとドラッグを共有 | 클립보드·끌기 공유 | Chung bộ nhớ tạm và kéo thả
+内容只留在本机 | 內容只留在本機 | Content stays on this PC | 内容はこの PC だけに残ります | 내용이 이 PC에만 남습니다 | Nội dung chỉ ở máy này
+正在接收 {n}%  {name} | 正在接收 {n}%  {name} | Receiving {n}%  {name} | 受信中 {n}%  {name} | 받는 중 {n}%  {name} | Đang nhận {n}%  {name}
+复制、拖动都能到其他电脑 | 複製、拖曳都能到其他電腦 | Copy and drag to other PCs | 他の PC へコピーやドラッグ可能 | 다른 PC로 복사하고 끌 수 있음 | Chép và kéo sang máy khác
+
+# 被控
+已连接到 {h} | 已連線到 {h} | Connected to {h} | {h} に接続しました | {h}에 연결됨 | Đã kết nối với {h}
+在 {h} 上拖动屏幕，设置这台电脑的位置。 | 在 {h} 上拖曳螢幕，設定這台電腦的位置。 | To set where this PC sits, drag its screen on {h}. | この PC の位置は、{h} で画面をドラッグして設定します。 | {h}에서 화면을 끌어 이 PC의 위치를 정하세요. | Để đặt vị trí của máy này, hãy kéo màn hình của nó trên {h}.
+正在查找主控电脑 | 正在尋找主控電腦 | Looking for the main PC | メイン PC を検索中 | 메인 PC를 찾는 중 | Đang tìm máy chính
+请确认主控已打开本软件，且两台电脑在同一局域网。一直找不到时，请填写主控地址。 | 請確認主控已開啟本軟體，且兩台電腦在同一區域網路。一直找不到時，請填寫主控位址。 | Make sure JoyPass is open on the main PC and both PCs are on the same network. If it is still not found, enter the main PC's address. | メイン PC で JoyPass が起動し、両方の PC が同じネットワークにあることを確認してください。見つからない場合は、メイン PC のアドレスを入力してください。 | 메인 PC에서 JoyPass가 실행 중이고 두 PC가 같은 네트워크에 있는지 확인하세요. 계속 찾지 못하면 메인 PC의 주소를 입력하세요. | Hãy chắc chắn JoyPass đang mở trên máy chính và hai máy ở cùng một mạng. Nếu vẫn không tìm thấy, hãy nhập địa chỉ máy chính.
+没有连上，正在重试 | 沒有連上，正在重試 | Not connected. Retrying | 接続できません。再試行中 | 연결 안 됨, 다시 시도 중 | Chưa kết nối được. Đang thử lại
+输入配对码，连接主控 | 輸入配對碼，連線到主控 | Enter the pairing code to connect | ペアリングコードを入力して接続 | 페어링 코드를 입력해 연결하세요 | Nhập mã ghép nối để kết nối
+配对码显示在主控电脑的窗口上。 | 配對碼顯示在主控電腦的視窗上。 | The code is shown in JoyPass on the main PC. | コードはメイン PC の画面に表示されています。 | 코드는 메인 PC의 창에 표시됩니다. | Mã hiển thị trong JoyPass trên máy chính.
+{e}。 | {e}。 | {e}. | {e}。 | {e}. | {e}.
+主控电脑 | 主控電腦 | Main PC | メイン PC | 메인 PC | Máy chính
+连接设置 | 連線設定 | Connection | 接続設定 | 연결 설정 | Kết nối
+主控地址 | 主控位址 | Main PC's address | メイン PC のアドレス | 메인 PC 주소 | Địa chỉ máy chính
+留空则自动查找 | 留空則自動尋找 | Leave empty to search | 空欄なら自動で検索 | 비워 두면 자동으로 찾음 | Để trống để tự động tìm
+连接 | 連線 | Connect | 接続 | 연결 | Kết nối
+配对码是 16 位字母和数字。 | 配對碼是 16 位字母和數字。 | The code has 16 letters and digits. | コードは英数字 16 文字です。 | 코드는 영문자와 숫자 16자리입니다. | Mã gồm 16 chữ cái và chữ số.
+配对码显示在主控电脑的窗口上 | 配對碼顯示在主控電腦的視窗上 | The code is shown on the main PC | コードはメイン PC に表示されます | 코드는 메인 PC에 표시됩니다 | Mã hiển thị trên máy chính
+修改配对码或地址后可重新连接 | 修改配對碼或位址後可重新連線 | Change the code or address to reconnect | 変更すると再接続できます | 코드나 주소를 바꾸면 다시 연결 | Đổi mã hoặc địa chỉ để kết nối lại
+找不到地址 {addr} | 找不到位址 {addr} | The address {addr} was not found | アドレス {addr} が見つかりません | 주소 {addr}을(를) 찾을 수 없습니다 | Không tìm thấy địa chỉ {addr}
+连不上 {ip}。请确认主控已打开本软件，且防火墙允许它通信 | 連不上 {ip}。請確認主控已開啟本軟體，且防火牆允許它通訊 | Cannot reach {ip}. Make sure JoyPass is open on the main PC and allowed through its firewall | {ip} に接続できません。メイン PC で JoyPass が起動し、ファイアウォールで許可されていることを確認してください | {ip}에 연결할 수 없습니다. 메인 PC에서 JoyPass가 실행 중이고 방화벽에서 허용되었는지 확인하세요 | Không kết nối được với {ip}. Hãy chắc chắn JoyPass đang mở trên máy chính và được tường lửa cho phép
+{ip} 没有响应 | {ip} 沒有回應 | {ip} is not responding | {ip} が応答しません | {ip}이(가) 응답하지 않습니다 | {ip} không phản hồi
+{ip} 拒绝了连接。请核对配对码，并确认两边软件版本相同 | {ip} 拒絕了連線。請核對配對碼，並確認兩邊軟體版本相同 | {ip} refused the connection. Check the pairing code and use the same version on both PCs | {ip} に接続を拒否されました。ペアリングコードと、両方の PC のバージョンが同じことを確認してください | {ip}이(가) 연결을 거부했습니다. 페어링 코드를 확인하고 두 PC의 버전을 맞추세요 | {ip} từ chối kết nối. Hãy kiểm tra mã ghép nối và dùng cùng phiên bản trên cả hai máy
+{ip} 没有接受本机 | {ip} 沒有接受本機 | {ip} did not accept this PC | {ip} がこの PC を受け付けませんでした | {ip}이(가) 이 PC를 받아들이지 않았습니다 | {ip} không chấp nhận máy này
+主控暂时没有响应，正在等它恢复 | 主控暫時沒有回應，正在等它恢復 | The main PC is not responding right now. Waiting for it to recover | メイン PC が一時的に応答していません。回復を待っています | 메인 PC가 잠시 응답하지 않습니다. 복구를 기다리는 중입니다 | Máy chính tạm thời không phản hồi. Đang chờ khôi phục
+
+# 故障
+端口 {TCP_PORT} 无法使用：{e} | 連接埠 {TCP_PORT} 無法使用：{e} | Port {TCP_PORT} cannot be used: {e} | ポート {TCP_PORT} を使用できません：{e} | 포트 {TCP_PORT}을(를) 사용할 수 없습니다: {e} | Không dùng được cổng {TCP_PORT}: {e}
+设置保存失败：{e}。请检查 {file} 是不是只读、磁盘是不是满了。下次改动设置时会再试。 | 設定儲存失敗：{e}。請檢查 {file} 是不是唯讀、磁碟是不是滿了。下次更改設定時會再試。 | Settings could not be saved: {e}. Check whether {file} is read-only or the disk is full. JoyPass will try again the next time you change a setting. | 設定を保存できませんでした：{e}。{file} が読み取り専用でないか、ディスクがいっぱいでないか確認してください。次に設定を変更したときに再試行します。 | 설정을 저장할 수 없습니다: {e}. {file} 파일이 읽기 전용인지, 디스크가 가득 찼는지 확인하세요. 다음에 설정을 바꿀 때 다시 시도합니다. | Không lưu được cài đặt: {e}. Hãy kiểm tra xem {file} có phải chỉ đọc hay ổ đĩa đã đầy không. JoyPass sẽ thử lại vào lần thay đổi cài đặt tiếp theo.
+设置文件有内容读不懂，已改用默认值。原来的文件另存在 {file}。请检查设置，需要时重新填写配对码。 | 設定檔有內容讀不懂，已改用預設值。原來的檔案另存在 {file}。請檢查設定，需要時重新填寫配對碼。 | Part of the settings file could not be read, so default values are used. The original file was saved as {file}. Check your settings and enter the pairing code again if needed. | 設定ファイルに読み取れない内容があったため、既定値を使っています。元のファイルは {file} に保存しました。設定を確認し、必要ならペアリングコードを入力し直してください。 | 설정 파일에 읽을 수 없는 내용이 있어 기본값을 사용합니다. 원래 파일은 {file}에 저장했습니다. 설정을 확인하고 필요하면 페어링 코드를 다시 입력하세요. | Có nội dung trong tệp cài đặt không đọc được nên đang dùng giá trị mặc định. Tệp gốc đã được lưu tại {file}. Hãy kiểm tra cài đặt và nhập lại mã ghép nối nếu cần.
+读不到设置文件 {file}：{e}。这次的改动不会保存。请重启 JoyPass；如果还是读不到，请把这个文件改名为 config.bad，再重启并重新设置。 | 讀不到設定檔 {file}：{e}。這次的變更不會儲存。請重新啟動 JoyPass；如果還是讀不到，請把這個檔案改名為 config.bad，再重新啟動並重新設定。 | Cannot read {file}: {e}. Changes will not be saved. Restart JoyPass. If this happens again, rename the file to config.bad, restart JoyPass and set it up again. | 設定ファイル {file} を読み込めません：{e}。今回の変更は保存されません。JoyPass を再起動してください。それでも読み込めない場合は、このファイルの名前を config.bad に変えてから再起動し、設定し直してください。 | 설정 파일 {file}을(를) 읽을 수 없습니다: {e}. 지금 변경한 내용은 저장되지 않습니다. JoyPass를 다시 시작하세요. 계속 읽을 수 없으면 이 파일의 이름을 config.bad로 바꾸고 다시 시작한 뒤 다시 설정하세요. | Không đọc được {file}: {e}. Thay đổi sẽ không được lưu. Hãy khởi động lại JoyPass. Nếu vẫn lỗi, hãy đổi tên tệp thành config.bad, khởi động lại rồi cài đặt lại.
+无法另存原来的设置 {file}：{e}。为了不丢失它，这次的改动不会保存。请排除这个问题后重启 JoyPass；或者把这个文件改名为 config.bad，再重启并重新设置。 | 無法另存原來的設定 {file}：{e}。為了不遺失它，這次的變更不會儲存。請排除這個問題後重新啟動 JoyPass；或者把這個檔案改名為 config.bad，再重新啟動並重新設定。 | Cannot back up {file}: {e}. To protect it, changes will not be saved. Fix this and restart JoyPass, or rename the file to config.bad, restart and set it up again. | 元の設定 {file} の控えを作成できません：{e}。元の設定を失わないように、今回の変更は保存されません。問題を解消して JoyPass を再起動するか、このファイルの名前を config.bad に変えてから再起動し、設定し直してください。 | 기존 설정 {file}의 사본을 만들 수 없습니다: {e}. 기존 설정을 잃지 않도록 지금 변경한 내용은 저장되지 않습니다. 문제를 해결하고 JoyPass를 다시 시작하거나, 이 파일의 이름을 config.bad로 바꾸고 다시 시작한 뒤 다시 설정하세요. | Không sao lưu được {file}: {e}. Để giữ tệp này, thay đổi sẽ không được lưu. Hãy khắc phục lỗi rồi khởi động lại JoyPass, hoặc đổi tên tệp thành config.bad, khởi động lại rồi cài đặt lại.
+启动时没有找到的设置文件 {file} 又出现了。这次的改动不会保存，请重启 JoyPass。 | 啟動時沒有找到的設定檔 {file} 又出現了。這次的變更不會儲存，請重新啟動 JoyPass。 | The settings file {file} was missing at startup but is there now. Changes made now will not be saved. Please restart JoyPass. | 起動時に見つからなかった設定ファイル {file} が見つかりました。今回の変更は保存されません。JoyPass を再起動してください。 | 시작할 때 없던 설정 파일 {file}이(가) 다시 나타났습니다. 지금 변경한 내용은 저장되지 않습니다. JoyPass를 다시 시작하세요. | Tệp cài đặt {file} không có lúc khởi động nhưng nay đã xuất hiện. Các thay đổi lần này sẽ không được lưu. Hãy khởi động lại JoyPass.
+开机启动设置失败：{e} | 開機啟動設定失敗：{e} | Start with Windows could not be changed: {e} | 自動起動を設定できませんでした：{e} | 자동 실행을 설정할 수 없습니다: {e} | Không đổi được chế độ khởi động cùng Windows: {e}
+程序路径无法识别 | 程式路徑無法識別 | The program path is not valid | プログラムのパスを認識できません | 프로그램 경로를 인식할 수 없습니다 | Đường dẫn chương trình không hợp lệ
+没能切换：{n} 有管理员权限。请点右侧按钮。 | 沒能切換：{n} 有系統管理員權限。請按右側按鈕。 | Not switched: {n} runs as administrator. Use the button on the right. | 切り替え不可：{n} は管理者権限です。右のボタンを押してください。 | 전환 안 됨: {n}은(는) 관리자 권한입니다. 오른쪽 버튼을 누르세요. | Chưa chuyển: {n} có quyền quản trị. Hãy bấm nút bên phải.
+没能切换：{n} 锁住了鼠标。按 Ctrl+Alt+Home 切换。 | 沒能切換：{n} 鎖住了滑鼠。按 Ctrl+Alt+Home 切換。 | Not switched: {n} has locked the mouse. Press Ctrl+Alt+Home. | 切り替え不可：{n} がマウスを固定中です。Ctrl+Alt+Home で切り替えます。 | 전환 안 됨: {n}이(가) 마우스를 잠갔습니다. Ctrl+Alt+Home을 누르세요. | Chưa chuyển: {n} đang khóa chuột. Nhấn Ctrl+Alt+Home.
+前台软件 | 前景軟體 | the app in front | 前面のアプリ | 앞에 있는 앱 | ứng dụng phía trước
+钩子线程启动失败 | 鍵鼠攔截啟動失敗 | Keyboard and mouse capture could not start | キーボードとマウスの取得を開始できませんでした | 키보드·마우스 감지를 시작할 수 없습니다 | Không khởi động được việc nhận bàn phím và chuột
+无法安装键鼠钩子（错误 {code}） | 無法攔截鍵鼠（錯誤 {code}） | Keyboard and mouse cannot be captured (error {code}) | キーボードとマウスを取得できません（エラー {code}） | 키보드·마우스를 감지할 수 없습니다(오류 {code}) | Không nhận được bàn phím và chuột (lỗi {code})
+
+# 剪贴板和拖动
+剪贴板无法使用：{e} | 剪貼簿無法使用：{e} | The clipboard cannot be used: {e} | クリップボードを使用できません：{e} | 클립보드를 사용할 수 없습니다: {e} | Không dùng được bộ nhớ tạm: {e}
+剪贴板被其他软件占用：{e} | 剪貼簿被其他軟體佔用：{e} | Another app is using the clipboard: {e} | 他のアプリがクリップボードを使用中です：{e} | 다른 앱이 클립보드를 사용 중입니다: {e} | Ứng dụng khác đang dùng bộ nhớ tạm: {e}
+剪贴板内容 | 剪貼簿內容 | Clipboard content | クリップボードの内容 | 클립보드 내용 | Nội dung bộ nhớ tạm
+剪贴板连接没有建立 | 剪貼簿連線沒有建立 | Clipboard sharing is not connected | クリップボードの共有が接続されていません | 클립보드 공유가 연결되지 않았습니다 | Chưa kết nối dùng chung bộ nhớ tạm
+没有共用这次复制：{e} | 沒有共用這次複製：{e} | This copy was not shared: {e} | このコピーは共有されませんでした：{e} | 이 복사는 공유되지 않았습니다: {e} | Lần sao chép này không được chia sẻ: {e}
+没有收到复制的内容：{e} | 沒有收到複製的內容：{e} | The copied content did not arrive: {e} | コピーした内容を受信できませんでした：{e} | 복사한 내용을 받지 못했습니다: {e} | Không nhận được nội dung đã chép: {e}
+复制的文件没有传完：{e} | 複製的檔案沒有傳完：{e} | The copied files did not finish: {e} | コピーしたファイルの転送が完了しませんでした：{e} | 복사한 파일을 모두 받지 못했습니다: {e} | Các tệp đã chép chưa truyền xong: {e}
+复制得太频繁，已暂停几秒。可能有其他软件也在同步剪贴板 | 複製得太頻繁，已暫停幾秒。可能有其他軟體也在同步剪貼簿 | Too many copies, so sharing paused for a few seconds. Another app may also be syncing the clipboard | コピーが多すぎるため数秒間停止しました。他のアプリもクリップボードを同期している可能性があります | 복사가 너무 잦아 몇 초간 멈췄습니다. 다른 앱도 클립보드를 동기화하고 있을 수 있습니다 | Sao chép quá nhiều nên tạm dừng vài giây. Có thể ứng dụng khác cũng đang đồng bộ bộ nhớ tạm
+传送失败：{e} | 傳送失敗：{e} | Sending failed: {e} | 送信に失敗しました：{e} | 보내지 못했습니다: {e} | Gửi không thành công: {e}
+内容太大，或文件名太长 | 內容太大，或檔名太長 | The content is too large or a file name is too long | 内容が大きすぎるか、ファイル名が長すぎます | 내용이 너무 크거나 파일 이름이 너무 깁니다 | Nội dung quá lớn hoặc tên tệp quá dài
+文件太多 | 檔案太多 | Too many files | ファイルが多すぎます | 파일이 너무 많습니다 | Quá nhiều tệp
+文件超过 {MAX_FILES} 个 | 檔案超過 {MAX_FILES} 個 | More than {MAX_FILES} files | ファイルが {MAX_FILES} 個を超えています | 파일이 {MAX_FILES}개를 넘습니다 | Có hơn {MAX_FILES} tệp
+没有这个格式 | 沒有這個格式 | This format is not available | この形式はありません | 이 형식이 없습니다 | Không có định dạng này
+数据长度不符 | 資料長度不符 | The data size does not match | データの長さが一致しません | 데이터 길이가 맞지 않습니다 | Kích thước dữ liệu không khớp
+没有这个文件 | 沒有這個檔案 | This file is not available | このファイルはありません | 이 파일이 없습니다 | Không có tệp này
+文件在传输中被改动 | 檔案在傳輸中被更動 | The file changed during transfer | 転送中にファイルが変更されました | 전송 중에 파일이 변경되었습니다 | Tệp đã bị thay đổi trong khi truyền
+不能复制整个磁盘，或文件名无法识别 | 不能複製整個磁碟，或檔名無法識別 | A whole drive cannot be copied, or a file name is not valid | ドライブ全体はコピーできません。またはファイル名を認識できません | 드라이브 전체는 복사할 수 없거나 파일 이름을 인식할 수 없습니다 | Không thể sao chép cả ổ đĩa, hoặc tên tệp không hợp lệ
+路径太长或文件名特殊：{rel} | 路徑太長或檔名特殊：{rel} | The path is too long or not supported: {rel} | パスが長すぎるか、使えない名前です：{rel} | 경로가 너무 길거나 지원되지 않는 이름입니다: {rel} | Đường dẫn quá dài hoặc tên không được hỗ trợ: {rel}
+无法读取 {rel}：{e} | 無法讀取 {rel}：{e} | {rel} cannot be read: {e} | {rel} を読み取れません：{e} | {rel}을(를) 읽을 수 없습니다: {e} | Không đọc được {rel}: {e}
+文件名无法识别 | 檔名無法識別 | A file name is not valid | ファイル名を認識できません | 파일 이름을 인식할 수 없습니다 | Tên tệp không hợp lệ
+文件名特殊：{name} | 檔名特殊：{name} | The file name is not supported: {name} | 使えないファイル名です：{name} | 지원되지 않는 파일 이름입니다: {name} | Tên tệp không được hỗ trợ: {name}
+连接已断开 | 連線已中斷 | The connection was lost | 接続が切れました | 연결이 끊어졌습니다 | Đã mất kết nối
+已取消，或已有新的复制 | 已取消，或已有新的複製 | Canceled, or replaced by a newer copy | キャンセルされたか、新しいコピーに置き換わりました | 취소되었거나 새로 복사한 내용이 있습니다 | Đã hủy hoặc đã có nội dung sao chép mới
+已有新的复制 | 已有新的複製 | Replaced by a newer copy | 新しいコピーに置き換わりました | 새로 복사한 내용이 있습니다 | Đã có nội dung sao chép mới
+内容不完整 | 內容不完整 | The content is incomplete | 内容が不完全です | 내용이 완전하지 않습니다 | Nội dung không đầy đủ
+对方发送得太慢 | 對方傳送得太慢 | The other PC is sending too slowly | 相手の送信が遅すぎます | 상대 PC의 전송이 너무 느립니다 | Máy kia gửi quá chậm
+对方发来的数据过多 | 對方傳來的資料過多 | The other PC sent too much data | 相手から受信したデータが多すぎます | 상대 PC가 너무 많은 데이터를 보냈습니다 | Máy kia gửi quá nhiều dữ liệu
+来源电脑无法提供内容 | 來源電腦無法提供內容 | The source PC cannot provide the content | コピー元の PC が内容を渡せません | 원본 PC가 내용을 제공할 수 없습니다 | Máy nguồn không cung cấp được nội dung
+内容已过期 | 內容已過期 | The content has expired | 内容の有効期限が切れました | 내용이 만료되었습니다 | Nội dung đã hết hạn
+清单无效 | 清單無效 | The content list is not valid | 一覧が無効です | 목록이 올바르지 않습니다 | Danh sách không hợp lệ
+内容没有就绪 | 內容沒有就緒 | The content is not ready | 内容の準備ができていません | 내용이 준비되지 않았습니다 | Nội dung chưa sẵn sàng
+图片数据无效 | 圖片資料無效 | The image data is not valid | 画像データが無効です | 이미지 데이터가 올바르지 않습니다 | Dữ liệu ảnh không hợp lệ
+位图无效 | 點陣圖無效 | The bitmap is not valid | ビットマップが無効です | 비트맵이 올바르지 않습니다 | Ảnh bitmap không hợp lệ
+内容太大，或软件没有交出内容 | 內容太大，或軟體沒有交出內容 | The content is too large, or the app did not provide it | 内容が大きすぎるか、アプリが内容を渡しませんでした | 내용이 너무 크거나 앱이 내용을 제공하지 않았습니다 | Nội dung quá lớn hoặc ứng dụng không cung cấp nội dung
+读不到文件清单 | 讀不到檔案清單 | The file list cannot be read | ファイル一覧を読み取れません | 파일 목록을 읽을 수 없습니다 | Không đọc được danh sách tệp
+文件清单无效 | 檔案清單無效 | The file list is not valid | ファイル一覧が無効です | 파일 목록이 올바르지 않습니다 | Danh sách tệp không hợp lệ
+压缩包或附件里的文件超过 50 MB，请先另存到文件夹再复制 | 壓縮檔或附件裡的檔案超過 50 MB，請先另存到資料夾再複製 | Files inside an archive or attachment exceed 50 MB. Save them to a folder first, then copy | 圧縮ファイルや添付内のファイルが 50 MB を超えています。フォルダーに保存してからコピーしてください | 압축 파일이나 첨부 안의 파일이 50 MB를 넘습니다. 폴더에 저장한 뒤 복사하세요 | Tệp trong tệp nén hoặc tệp đính kèm vượt quá 50 MB. Hãy lưu vào thư mục rồi sao chép
+软件没有交出 {name} 的内容 | 軟體沒有交出 {name} 的內容 | The app did not provide {name} | アプリが {name} の内容を渡しませんでした | 앱이 {name}의 내용을 제공하지 않았습니다 | Ứng dụng không cung cấp nội dung của {name}
+拖动的内容没有送到：{e} | 拖曳的內容沒有送到：{e} | The dragged content did not arrive: {e} | ドラッグした内容が届きませんでした：{e} | 끌어온 내용이 도착하지 않았습니다: {e} | Nội dung kéo thả không tới nơi: {e}
+拖动没有完成：{e} | 拖曳沒有完成：{e} | The drag did not finish: {e} | ドラッグが完了しませんでした：{e} | 끌기가 완료되지 않았습니다: {e} | Kéo thả chưa hoàn tất: {e}
+拖动的文件没有传完：{e} | 拖曳的檔案沒有傳完：{e} | The dragged files did not finish: {e} | ドラッグしたファイルの転送が完了しませんでした：{e} | 끌어온 파일을 모두 받지 못했습니다: {e} | Các tệp kéo thả chưa truyền xong: {e}
+拖动的文件太久没有传完，已取消 | 拖曳的檔案太久沒有傳完，已取消 | The dragged files took too long, so the drag was canceled | ドラッグしたファイルの転送に時間がかかりすぎたため、キャンセルしました | 끌어온 파일의 전송이 너무 오래 걸려 취소했습니다 | Các tệp kéo thả truyền quá lâu nên đã bị hủy
+放下时屏幕被锁定，请重新拖动 | 放下時螢幕被鎖定，請重新拖曳 | The screen was locked when you dropped. Drag again | ドロップ時に画面がロックされていました。もう一度ドラッグしてください | 놓을 때 화면이 잠겨 있었습니다. 다시 끌어 주세요 | Màn hình bị khóa khi bạn thả. Hãy kéo lại
+光标处有权限更高或始终置顶的窗口 | 游標處有權限更高或永遠在最上層的視窗 | A window with higher rights, or one always on top, is under the pointer | ポインターの位置に、権限が高いか常に手前に表示されるウィンドウがあります | 포인터 위치에 권한이 더 높거나 항상 위에 있는 창이 있습니다 | Có cửa sổ quyền cao hơn hoặc luôn ở trên cùng tại vị trí con trỏ
+光标处有权限更高的窗口 | 游標處有權限更高的視窗 | A window with higher rights is under the pointer | ポインターの位置に、権限が高いウィンドウがあります | 포인터 위치에 권한이 더 높은 창이 있습니다 | Có cửa sổ quyền cao hơn tại vị trí con trỏ
+拖动被中断，请再拖一次 | 拖曳被中斷，請再拖一次 | Dragging was interrupted. Please drag again | ドラッグが中断されました。もう一度ドラッグしてください | 끌기가 중단되었습니다. 다시 끌어 주세요 | Việc kéo bị gián đoạn. Hãy kéo lại
+那台电脑没有开启共用，拖动的内容过不去 | 那台電腦沒有開啟共用，拖曳的內容過不去 | Sharing is off on that PC, so the drag cannot go there | その PC では共有がオフのため、ドラッグできません | 그 PC에서 공유가 꺼져 있어 끌어 놓을 수 없습니다 | Máy đó chưa bật dùng chung nên không kéo sang được
+
+# 看屏幕切换
+看屏幕切换 | 看螢幕切換 | Switch by looking | 画面を見て切り替え | 화면 보며 전환 | Chuyển theo hướng nhìn
+返回 | 返回 | Back | 戻る | 뒤로 | Quay lại
+看着哪台，就切到哪台 | 看著哪台，就切到哪台 | Look at a PC to switch to it | 見ている PC に切り替える | 보는 PC로 전환 | Nhìn máy nào thì chuyển sang máy đó
+看多久后切换 | 看多久後切換 | Switch after looking for | 切り替えるまでの時間 | 전환까지 보는 시간 | Nhìn bao lâu thì chuyển
+{n} 秒 | {n} 秒 | {n} s | {n} 秒 | {n}초 | {n} giây
+用这台电脑的摄像头 | 用這台電腦的相機 | Use this PC's camera | この PC のカメラを使う | 이 PC의 카메라 사용 | Dùng camera của máy này
+摄像头 | 相機 | Camera | カメラ | 카메라 | Camera
+画面只在本机处理，不保存，不发送。 | 畫面只在本機處理，不儲存，也不傳送。 | The picture is processed on this PC only. It is not saved or sent. | 映像はこの PC だけで処理し、保存も送信もしません。 | 영상은 이 PC에서만 처리하며 저장하거나 전송하지 않습니다. | Hình ảnh chỉ xử lý trên máy này, không lưu, không gửi đi.
+暂时放开摄像头 | 暫時放開相機 | Release the camera for now | カメラを一時的に解放 | 카메라 잠시 해제 | Tạm nhường camera
+继续使用摄像头 | 繼續使用相機 | Use the camera again | カメラの使用を再開 | 카메라 다시 사용 | Dùng lại camera
+每台电脑怎么判断 | 每台電腦怎麼判斷 | How JoyPass knows where you look | PC ごとの判断方法 | PC별 판단 방법 | Cách nhận biết từng máy
+自己的摄像头 | 自己的相機 | Own camera | 自分のカメラ | 자체 카메라 | Camera của máy đó
+已记录方向 | 已記錄方向 | Recorded | 記録済み | 기록됨 | Đã ghi hướng
+还没有记录 | 還沒有記錄 | Not recorded | 未記録 | 기록 없음 | Chưa ghi
+记录 | 記錄 | Record | 記録 | 기록 | Ghi
+重录 | 重錄 | Record again | 再記録 | 다시 기록 | Ghi lại
+再加一块屏 | 再加一個螢幕 | Add another screen | 画面をもう 1 つ追加 | 화면 하나 더 추가 | Thêm màn hình nữa
+有几块屏时，每块都要录，包括主屏。 | 有幾個螢幕時，每個都要錄，包括主螢幕。 | With several screens, record each one, including the main screen. | 画面が複数あるときは、メイン画面も含めて 1 つずつ記録します。 | 화면이 여러 개면 주 화면까지 각각 기록해야 합니다. | Có nhiều màn hình thì phải ghi từng màn, kể cả màn chính.
+搬动屏幕或摄像头后，请重录。 | 搬動螢幕或相機後，請重錄。 | Record again after moving a screen or the camera. | 画面やカメラを動かしたら、記録し直してください。 | 화면이나 카메라를 옮겼으면 다시 기록하세요. | Sau khi dời màn hình hoặc camera, hãy ghi lại.
+换了摄像头，请重录。 | 換了相機，請重錄。 | The camera changed. Record again. | カメラが変わりました。記録し直してください。 | 카메라가 바뀌었습니다. 다시 기록하세요. | Đã đổi camera. Hãy ghi lại.
+请先在主控上打开看屏幕切换 | 請先在主控上開啟看螢幕切換 | Turn on “Switch by looking” on the main PC first | 先にメイン PC で「画面を見て切り替え」をオンにしてください | 먼저 메인 PC에서 ‘화면 보며 전환’을 켜세요 | Hãy bật chuyển theo hướng nhìn trên máy chính trước
+主控版本较旧，不支持看屏幕切换 | 主控版本較舊，不支援看螢幕切換 | The main PC is older and does not support “Switch by looking” | メイン PC のバージョンが古く、「画面を見て切り替え」に対応していません | 메인 PC 버전이 오래되어 ‘화면 보며 전환’을 지원하지 않습니다 | Máy chính dùng bản cũ, không hỗ trợ chuyển theo hướng nhìn
+请先连接主控 | 請先連線主控 | Connect to the main PC first | 先にメイン PC に接続してください | 먼저 메인 PC에 연결하세요 | Hãy kết nối với máy chính trước
+现在：在看 {name} | 現在：在看 {name} | Now: looking at {name} | 現在：{name} を見ています | 지금: {name} 보는 중 | Bây giờ: đang nhìn {name}
+没在看任何一台 | 沒在看任何一台 | Looking at no PC | どの PC も見ていません | 어느 PC도 보지 않음 | Không nhìn máy nào
+没看到人 | 沒看到人 | No one in view | 人が見えません | 사람이 보이지 않음 | Không thấy người
+正在记录 | 正在記錄 | Recording | 記録中 | 기록 중 | Đang ghi
+现在请看着 {name} 的屏幕，听到提示音后保持不动，响两声再看回来 | 現在請看著 {name} 的螢幕，聽到提示音後保持不動，響兩聲再看回來 | Now look at the screen of {name}. After the beep, hold still; when it beeps twice, look back at this screen. | 今から {name} の画面を見てください。音が鳴ったら動かずにそのままにし、2 回鳴ったらこちらに視線を戻してください。 | 지금 {name}의 화면을 보세요. 소리가 나면 움직이지 말고, 두 번 울리면 이쪽을 다시 보세요. | Giờ hãy nhìn màn hình của {name}. Nghe tiếng bíp thì giữ yên, hai tiếng bíp thì nhìn lại màn hình này.
+正在记录，请看着 {name} 的屏幕不动 | 正在記錄，請看著 {name} 的螢幕不動 | Recording. Keep looking at the screen of {name} without moving. | 記録中です。{name} の画面を見たまま動かないでください。 | 기록 중입니다. {name}의 화면을 보며 움직이지 마세요. | Đang ghi. Hãy nhìn màn hình của {name} và giữ yên.
+看回这里，马上再录一次 | 看回這裡，馬上再錄一次 | Look back here. Recording again in a moment. | こちらを見てください。もう一度記録します。 | 이쪽을 보세요. 곧 다시 기록합니다. | Nhìn lại đây, ghi lại ngay.
+记录好了 | 記錄好了 | Recorded | 記録しました | 기록했습니다 | Đã ghi xong
+没看清你的脸。请把摄像头朝向自己一些，再录一次。 | 沒看清你的臉。請把相機朝向自己一些，再錄一次。 | Your face was not clear. Point the camera at yourself a bit more and record again. | 顔がよく見えませんでした。カメラを自分に向けて、もう一度記録してください。 | 얼굴이 잘 보이지 않았습니다. 카메라를 자신 쪽으로 돌리고 다시 기록하세요. | Không thấy rõ mặt. Hãy hướng camera về phía mình rồi ghi lại.
+电脑太忙，没看够。请等它空一些，再录一次。 | 電腦太忙，沒看夠。請等它空一些，再錄一次。 | This PC was too busy to see enough. Wait until it is less busy and record again. | PC が忙しく、十分に確認できませんでした。負荷が下がってから、もう一度記録してください。 | PC가 너무 바빠 충분히 확인하지 못했습니다. 여유가 생기면 다시 기록하세요. | Máy quá bận nên chưa nhìn đủ. Hãy đợi máy bớt bận rồi ghi lại.
+头动得太多。请看着屏幕不动，再录一次。 | 頭動得太多。請看著螢幕不動，再錄一次。 | Your head moved too much. Keep looking at the screen without moving and record again. | 頭の動きが大きすぎます。画面を見たまま動かないで、もう一度記録してください。 | 머리를 너무 많이 움직였습니다. 화면을 보며 움직이지 말고 다시 기록하세요. | Đầu cử động quá nhiều. Hãy nhìn màn hình và giữ yên rồi ghi lại.
+这个方向和 {name} 太接近，分不开。搬动过屏幕时，请先清除 {name} 的方向；没有搬动过，请把两块屏幕分开些，再录一次。 | 這個方向和 {name} 太接近，分不開。搬動過螢幕時，請先清除 {name} 的方向；沒有搬動過，請把兩個螢幕分開些，再錄一次。 | This direction is too close to {name} to tell apart. If you moved the screens, clear the direction of {name} first. If not, move the two screens apart and record again. | この向きは {name} に近すぎて区別できません。画面を動かした場合は、先に {name} の向きを消去してください。動かしていない場合は、2 つの画面を離してから、もう一度記録してください。 | 이 방향은 {name}와(과) 너무 가까워 구분할 수 없습니다. 화면을 옮겼다면 먼저 {name}의 방향을 지우세요. 옮기지 않았다면 두 화면을 좀 더 떼고 다시 기록하세요. | Hướng này quá gần {name}, không phân biệt được. Nếu đã di chuyển màn hình, hãy xóa hướng của {name} trước. Nếu không, hãy đặt hai màn hình xa nhau hơn rồi ghi lại.
+清除方向 | 清除方向 | Clear direction | 向きを消去 | 방향 지우기 | Xóa hướng
+已清除 {name} 的方向。请重新记录 {name} 和刚才没录成的那台。 | 已清除 {name} 的方向。請重新記錄 {name} 和剛才沒錄成的那台。 | The direction of {name} was cleared. Record {name} and the PC that just failed again. | {name} の向きを消去しました。{name} と、先ほど記録できなかった PC をもう一度記録してください。 | {name}의 방향을 지웠습니다. {name}와(과) 방금 기록하지 못한 PC를 다시 기록하세요. | Đã xóa hướng của {name}. Hãy ghi lại {name} và máy vừa ghi không được.
+看屏幕切换出错，已停用。请重启 JoyPass。 | 看螢幕切換發生錯誤，已停用。請重新啟動 JoyPass。 | Switching by looking stopped because of an error. Restart JoyPass. | 画面を見て切り替える機能はエラーのため停止しました。JoyPass を再起動してください。 | 화면을 보고 전환하는 기능이 오류로 중지되었습니다. JoyPass를 다시 시작하세요. | Tính năng nhìn để chuyển đã dừng do lỗi. Hãy khởi động lại JoyPass.
+这个方向和本机太接近。请先记录本机，或把屏幕分开些，再录这台。 | 這個方向和本機太接近。請先記錄本機，或把螢幕分開些，再錄這台。 | This direction is too close to this PC. Record this PC first, or move the screens apart, then record this one. | この向きはこの PC に近すぎます。先にこの PC を記録するか、画面を離してから記録してください。 | 이 방향은 이 PC와 너무 가깝습니다. 먼저 이 PC를 기록하거나 화면을 떼고 나서 기록하세요. | Hướng này quá gần máy này. Hãy ghi máy này trước, hoặc đặt màn hình xa nhau hơn rồi ghi máy đó.
+两次看的方向差得太多。请两次都看着同一块屏幕，再录一次。 | 兩次看的方向差得太多。請兩次都看著同一個螢幕，再錄一次。 | The two readings differ too much. Look at the same screen both times and record again. | 2 回の向きが違いすぎます。2 回とも同じ画面を見て、もう一度記録してください。 | 두 번 본 방향이 너무 다릅니다. 두 번 모두 같은 화면을 보고 다시 기록하세요. | Hai lần nhìn lệch nhau quá nhiều. Hãy nhìn cùng một màn hình cả hai lần rồi ghi lại.
+没有找到摄像头。可以让旁边有摄像头的电脑代为判断。 | 沒有找到相機。可以讓旁邊有相機的電腦代為判斷。 | No camera was found. A nearby PC with a camera can tell when you look at this PC. | カメラが見つかりません。カメラのある近くの PC に判断させることができます。 | 카메라를 찾지 못했습니다. 카메라가 있는 옆 PC가 대신 판단할 수 있습니다. | Không tìm thấy camera. Máy bên cạnh có camera có thể nhận biết thay.
+没有打开摄像头。 | 沒有開啟相機。 | The camera is off. | カメラがオフです。 | 카메라가 꺼져 있습니다. | Camera đang tắt.
+摄像头正被别的软件使用，会自动重试。 | 相機正被別的軟體使用，會自動重試。 | Another app is using the camera. It will retry automatically. | カメラは他のアプリが使用中です。自動で再試行します。 | 다른 앱이 카메라를 쓰고 있습니다. 자동으로 다시 시도합니다. | Ứng dụng khác đang dùng camera. Sẽ tự thử lại.
+Windows 不允许使用摄像头。请在“设置 > 隐私和安全性 > 摄像头”里允许桌面应用。 | Windows 不允許使用相機。請在「設定 > 隱私權與安全性 > 相機」裡允許傳統型應用程式。 | Windows does not allow the camera. Allow desktop apps in Settings > Privacy & security > Camera. | Windows がカメラの使用を許可していません。「設定 > プライバシーとセキュリティ > カメラ」でデスクトップ アプリを許可してください。 | Windows에서 카메라 사용을 허용하지 않았습니다. ‘설정 > 개인 정보 및 보안 > 카메라’에서 데스크톱 앱을 허용하세요. | Windows không cho dùng camera. Hãy cho phép ứng dụng máy tính trong Cài đặt > Quyền riêng tư & bảo mật > Camera.
+画面处理太慢，已停用摄像头。过一会儿会自动再试，也可以换一个摄像头。 | 畫面處理太慢，已停用相機。過一會兒會自動再試，也可以換一個相機。 | The picture is processed too slowly, so the camera was turned off. JoyPass will try again later. You can also choose another camera. | 映像の処理が遅すぎるため、カメラを停止しました。しばらくすると自動で再試行します。別のカメラを選ぶこともできます。 | 화면 처리가 너무 느려 카메라를 껐습니다. 잠시 후 자동으로 다시 시도합니다. 다른 카메라를 선택할 수도 있습니다. | Xử lý hình ảnh quá chậm nên đã tắt camera. Lát nữa sẽ tự thử lại. Bạn cũng có thể chọn camera khác.
+已暂时放开摄像头。 | 已暫時放開相機。 | The camera is released for now. | カメラを一時的に解放しています。 | 카메라를 잠시 해제했습니다. | Đã tạm nhường camera.
+正在打开摄像头… | 正在開啟相機… | Starting the camera… | カメラを起動しています… | 카메라를 켜는 중… | Đang mở camera…
+正在查找摄像头… | 正在尋找相機… | Looking for cameras… | カメラを検索中… | 카메라를 찾는 중… | Đang tìm camera…
+正在等主控回应… | 正在等主控回應… | Waiting for the main PC… | メイン PC の応答を待っています… | 메인 PC의 응답을 기다리는 중… | Đang chờ máy chính trả lời…
+正在记录，请先取消 | 正在記錄，請先取消 | Recording. Cancel it first | 記録中です。先にキャンセルしてください | 기록 중입니다. 먼저 취소하세요 | Đang ghi. Hãy hủy trước
+记录中断了，请再录一次。 | 記錄中斷了，請再錄一次。 | Recording was interrupted. Record again. | 記録が中断されました。もう一度記録してください。 | 기록이 중단되었습니다. 다시 기록하세요. | Việc ghi bị gián đoạn. Hãy ghi lại.
+{name}：{text} | {name}：{text} | {name}: {text} | {name}：{text} | {name}: {text} | {name}: {text}
+开源许可 | 開源授權 | Open source licenses | オープンソース ライセンス | 오픈 소스 라이선스 | Giấy phép nguồn mở
+每台电脑最多 4 块屏 | 每台電腦最多 4 個螢幕 | At most 4 screens per PC | 1 台につき最大 4 画面 | PC당 최대 화면 4개 | Mỗi máy tối đa 4 màn hình
+没有摄像头 | 沒有相機 | No camera | カメラなし | 카메라 없음 | Không có camera
+已打开 | 已開啟 | On | オン | 켜짐 | Đang bật
+已关闭 | 已關閉 | Off | オフ | 꺼짐 | Đang tắt
+不支持 | 不支援 | Not supported | 非対応 | 지원 안 함 | Không hỗ trợ
